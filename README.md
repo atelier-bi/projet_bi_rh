@@ -1,55 +1,108 @@
 # Projet BI — Analyse des départs des salariés
 
-## Présentation du projet
+## Présentation
 
-Ce projet est réalisé dans le cadre du module **Atelier Business Intelligence — Master 2 Business Analytics**.
+Projet réalisé dans le cadre du module Atelier Business Intelligence,
+Master 2 Business Analytics — Esprit School of Business, 2026-2027.
 
-Il vise à analyser les départs des salariés afin d'aider la direction des ressources humaines à identifier les départements et les profils nécessitant une attention particulière.
+Encadrant : Anis Ben Haddada.
+
+## Équipe
+
+- Eya Ben Salah — Product Owner
+- Emna Ben Boubaker — Scrum Master
+- Ryma Aouni — Developer
+- Rimeh Laroussi — Developer
 
 ## Problématique
 
-Dans quels départements et pour quels profils la direction RH devrait-elle examiner les départs en priorité afin de cibler ses actions de fidélisation ?
+Dans quels départements et pour quels profils la direction RH
+devrait-elle examiner les départs en priorité afin de cibler
+ses actions de fidélisation ?
 
 ## Source des données
 
-- **Dataset :** IBM HR Analytics Employee Attrition & Performance
-- **Source :** Kaggle
-- **Format :** CSV
-- **Volume :** 1 470 salariés et 35 variables
-- **Nature :** Données fictives
+- IBM HR Analytics — Employee Attrition & Performance.
+- Source : Kaggle.
+- 1 470 salariés et 35 variables initiales.
+- Données fictives.
+
+## Méthodologie
+
+Le projet combine SCRUM pour la gestion agile du travail
+et CRISP-DM pour la réalisation analytique.
+
+## Organisation des sprints
+
+| Sprint | Objectif |
+|---|---|
+| Sprint 0 | Cadrage du projet |
+| Sprint 1 | Compréhension des données |
+| Sprint 2 | Préparation des données |
+| Sprint 3 | Modélisation prédictive |
+| Sprint 4 | Modélisation dimensionnelle et analyses Power BI |
+| Sprint 5 | Évaluation finale et déploiement |
 
 ## Outils utilisés
 
-- Python : exploration et analyse des données
-- Google Colab : exécution du notebook
-- Pandas : manipulation des données
-- Matplotlib et Seaborn : visualisation
-- GitHub : versionnement et collaboration
-- Power BI : visualisation décisionnelle
+- Python et Google Colab
+- Pandas, Matplotlib et Seaborn
+- Scikit-learn et XGBoost
+- Power BI, Power Query et DAX
+- Jira
+- GanttProject
+- GitHub
+- Excel
 
-## Bloc B — Data Understanding
+## Principaux résultats
 
-Les livrables réalisés sont :
+- Effectif total : 1 470 salariés.
+- Nombre de départs : 237.
+- Salariés actifs : 1 233.
+- Proportion d'attrition : 16,12 %.
+- Proportion de rétention : 83,88 %.
 
-- **L6 :** Inventaire des sources de données
-- **L7 :** Description du jeu de données
-- **L8 :** Rapport d'exploration statistique
-- **L9 :** Diagnostic de la qualité des données
-- **L10 :** Dictionnaire des données
+## Modèle prédictif retenu
 
-## Organisation des fichiers
+Régression logistique avec C = 0,1.
 
-- `02_Données/carnets/` : notebook Python
-- `02_Données/données/` : dataset CSV
-- `02_Données/rapports/` : dictionnaire des données
+| Indicateur | Résultat sur le test |
+|---|---|
+| Accuracy | 77,21 % |
+| Precision | 38,37 % |
+| Recall | 70,21 % |
+| F1-score | 49,62 % |
+| ROC-AUC | 83,91 % |
 
-## Reproduire les analyses
+## Tableau de bord Power BI
 
-1. Télécharger le dataset CSV depuis le dépôt.
-2. Ouvrir le notebook dans Google Colab.
-3. Exécuter les cellules dans l'ordre.
-4. Importer le fichier CSV lorsque Google Colab le demande.
-5. Consulter les statistiques, les graphiques et les résultats des contrôles qualité.
+Le tableau de bord comporte quatre pages :
+
+1. Vue globale RH.
+2. Analyse détaillée de l'attrition.
+3. Analyse des facteurs d'attrition.
+4. Analyse prédictive.
+
+## Organisation du dépôt
+
+- 01_Cadrage : cadrage et problématique.
+- 02_Données : compréhension et exploration.
+- 03_Planification : planning GanttProject.
+- 04_Scrum_Jira : organisation Scrum.
+- 05_PowerBI : tableaux de bord et captures.
+- 06_Rapport_Sprint1 : rapport du Sprint 1.
+- 07_Collaboration_GitHub : collaboration et versionnement.
+- 08_Sprint2_Préparation_des_données : préparation des données.
+- 09_Sprint3_Modélisation : modélisation prédictive.
+- 10_Sprint4_Évaluation_Déploiement : travaux des Sprints 4 et 5.
+
+## Limites
+
+Les données sont fictives et ne comportent pas d'historique daté.
+Les associations observées ne représentent pas des relations
+de causalité. Le modèle nécessite une validation sur des données
+réelles avant toute utilisation opérationnelle.
+
 
 ## Limites
 
